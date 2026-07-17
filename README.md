@@ -1,43 +1,30 @@
-# Hi, I'm Hrucha Patil 👋
+# Hi, I'm Hrucha Patil 
 
-Electronics & Telecommunication Engineering Student passionate about Artificial Intelligence, Machine Learning, and Full Stack Development.
+Final-year ENTC Engineering student building toward AI/ML and full-stack software roles — 
+with hands-on ML deployment experience and an embedded systems background most software-only 
+candidates don't have.
 
-# About Me
+## Featured Projects
 
-- Electronics & Telecommunication Engineering Student
-- AI/ML Intern
-- Python Full Stack Developer
-- Interested in AI, Machine Learning, and Web Development
-- PCB Design Enthusiast
-- Currently building real-world AI/ML and Full Stack projects
+** Instagram Content Performance Predictor **
+Random Forest classifier predicting post performance — **85.13% accuracy** — deployed as an 
+interactive Streamlit app.
+`Python` `Scikit-learn` `Pandas` `Streamlit`
 
-# Technologies
+** Movie Recommendation System **
+Content-based recommender using the TMDB 5000 dataset — CountVectorizer + cosine similarity 
+to surface the top 5 similar titles.
+`Python` `NLTK` `Pandas`
 
-- Python
-- HTML
-- CSS
-- JavaScript
-- SQL
-- Streamlit
-- Pandas
-- NumPy
-- Scikit-learn
-- Git
-- GitHub
+** RFID-Based Attendance System **
+Automated attendance logging using Arduino + RFID with real-time serial data capture.
+`Arduino` `RFID` `Embedded C`
 
-# Current Projects
+##  Technologies
+Python · Flask · SQL · HTML/CSS/JavaScript · Scikit-learn · Pandas · NumPy · Git · Embedded Systems (Arduino, PCB Design)
 
-- Instagram Content Performance Prediction
-- Movie Recommendation System
+##  Currently Learning
+Data Structures & Algorithms · Advanced Full-Stack Development
 
-# Currently Learning
-
-- Advanced Python Full Stack Development
-- Machine Learning
-- Data Structures & Algorithms
-
-# Connect with Me
-
-LinkedIn: (Add later)
-
+##  Connect
 Email: hruchapatil.work@gmail.com
