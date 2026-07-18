@@ -1,4 +1,4 @@
-# Hi, I'm Hrucha Patil 👋
+# Hi, I'm Hrucha Patil 
 
 Final-year ENTC Engineering student building toward AI/ML and full-stack software roles — with hands-on ML deployment experience and an embedded systems background most software-only candidates don't have.
 
